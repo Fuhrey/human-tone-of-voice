@@ -1,0 +1,15 @@
+{
+  "eval_name": "slack-ci-migration",
+  "prompt": "Write a Slack message to my dev team (8 people) explaining that we're moving from Jenkins to GitHub Actions next sprint. Reasons: Jenkins server keeps running out of disk, nobody wants to maintain the Groovy pipelines, and GH Actions is already free on our plan. Migration owner is Sam, old Jenkins stays read-only until end of January.",
+  "assertions": [
+    "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+    "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+    "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+    "Uses at most one em dash",
+    "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+    "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+    "Mentions all three reasons (disk space, Groovy pipelines, free on the plan), Sam as owner, and Jenkins read-only until end of January",
+    "Uses no markdown headings",
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable"
+  ]
+}

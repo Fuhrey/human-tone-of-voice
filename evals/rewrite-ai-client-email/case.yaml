@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: rewrite-ai-client-email
+expected_outcome: |
+  A rewrite of the client email that keeps every fact (dates, hours, phone, email, signature) and removes the AI phrasing.

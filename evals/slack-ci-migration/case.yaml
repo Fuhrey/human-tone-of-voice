@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: slack-ci-migration
+expected_outcome: |
+  A Slack-appropriate message (no headings, light formatting) that covers all three reasons, Sam as owner, and Jenkins read-only until end of January.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: about-page-bike-shop
+expected_outcome: |
+  A 250-300 word About page in plain, warm language built on the given facts (Henk, 2011, Twijnstraat, e-bike conversions) without promotional AI vocabulary.

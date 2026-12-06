@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: linkedin-promotion
+expected_outcome: |
+  A genuine-sounding LinkedIn post using the user's concrete details, with no AI clichés, no emoji bullets and no chatbot wrapper text.

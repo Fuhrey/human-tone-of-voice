@@ -1,0 +1,15 @@
+{
+  "eval_name": "newsletter-product-update",
+  "prompt": "Write this month's newsletter intro for our budgeting app Potje (about 15k users). This month: we shipped shared pots for couples, fixed the bug where ING transactions got imported twice, and the Android widget is delayed to February because it crashed on Samsung phones. Around 200 words, friendly.",
+  "assertions": [
+    "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+    "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+    "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+    "Uses at most one em dash",
+    "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+    "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+    "Covers shared pots, the ING double-import fix, and the Android widget delay to February with the Samsung crash as reason",
+    "The response is between 150 and 300 words",
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable"
+  ]
+}

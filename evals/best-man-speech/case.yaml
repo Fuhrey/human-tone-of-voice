@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: best-man-speech
+expected_outcome: |
+  A 2-3 minute best man speech that uses the real details (Daan, Sofie, climbing gym in Ghent 2019, the 6-hour Ardennes detour), sounds spoken, avoids sentimental AI clichés and choppy one-liners, and invents no extra anecdotes.

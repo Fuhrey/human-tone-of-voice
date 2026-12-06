@@ -1,0 +1,61 @@
+{
+  "expectations": [
+    {
+      "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce)",
+      "passed": true,
+      "evidence": "0 hits []"
+    },
+    {
+      "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+      "passed": true,
+      "evidence": "0 hits []"
+    },
+    {
+      "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+      "passed": true,
+      "evidence": "[]"
+    },
+    {
+      "text": "Uses at most one em dash",
+      "passed": true,
+      "evidence": "0 em dashes"
+    },
+    {
+      "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+      "passed": true,
+      "evidence": "0 hits []"
+    },
+    {
+      "text": "Keeps every fact: January 6 2027, 8:00-20:00 CET Monday to Friday, Saturday email support 10:00-14:00, +31 20 555 0142, support@clearline.nl, signed Marieke de Vries",
+      "passed": true,
+      "evidence": "all present"
+    },
+    {
+      "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+      "passed": true,
+      "evidence": "Nothing invented."
+    }
+  ],
+  "summary": {
+    "passed": 7,
+    "failed": 0,
+    "total": 7,
+    "pass_rate": 1.0
+  },
+  "checker": {
+    "tell_score": 0,
+    "rhythm": {
+      "sentences": 16,
+      "mean_len": 11.4,
+      "stdev_len": 8.1,
+      "burstiness_cv": 0.71
+    },
+    "formatting": {
+      "em_dashes": 0,
+      "emoji": 0,
+      "bold_spans": 0,
+      "headings": 0,
+      "staccato_runs": 0
+    }
+  }
+}

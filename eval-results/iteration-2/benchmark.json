@@ -1,0 +1,1632 @@
+{
+  "metadata": {
+    "skill_name": "human-tone-of-voice",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-12-06T22:07:20Z",
+    "evals_run": [
+      "about-page-bike-shop",
+      "best-man-speech",
+      "linkedin-promotion",
+      "newsletter-product-update",
+      "rewrite-ai-client-email",
+      "slack-ci-migration"
+    ],
+    "runs_per_configuration": 1
+  },
+  "runs": [
+    {
+      "eval_id": "about-page-bike-shop",
+      "eval_name": "about-page-bike-shop",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 9,
+        "failed": 0,
+        "total": 9,
+        "time_seconds": 33.4,
+        "tokens": 35529,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Mentions Henk, 2011, Twijnstraat and e-bike conversions",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "The response is between 200 and 380 words",
+          "passed": true,
+          "evidence": "294 words"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "'Fifteen years' derives from 2011; rest is texture or general knowledge, no invented policies or places."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "best-man-speech",
+      "eval_name": "best-man-speech",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 9,
+        "failed": 0,
+        "total": 9,
+        "time_seconds": 36.9,
+        "tokens": 34398,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Uses Daan, Sofie, the climbing gym in Ghent, 2019 and the 6-hour Ardennes story",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "The speech is 250-500 words (roughly 2-3 minutes spoken)",
+          "passed": true,
+          "evidence": "392 words (incl. any wrapper text)"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "Builds jokes from the given facts (painted climbing routes, map advice); no invented events."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "linkedin-promotion",
+      "eval_name": "linkedin-promotion",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 9,
+        "failed": 0,
+        "total": 9,
+        "time_seconds": 19.2,
+        "tokens": 34623,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Includes the user's concrete details: 3 years, Airflow, Snowflake, Priya and the platform team",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "Uses no emoji",
+          "passed": true,
+          "evidence": "0 emoji"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "Only given facts; suggests adding a real number rather than inventing one."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "newsletter-product-update",
+      "eval_name": "newsletter-product-update",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 9,
+        "failed": 0,
+        "total": 9,
+        "time_seconds": 30.5,
+        "tokens": 35232,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Covers shared pots, the ING double-import fix, and the Android widget delay to February with the Samsung crash as reason",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "The response is between 150 and 300 words",
+          "passed": true,
+          "evidence": "225 words (incl. any wrapper text)"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "Only given facts; flags the duplicate-cleanup question instead of assuming."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "rewrite-ai-client-email",
+      "eval_name": "rewrite-ai-client-email",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.88,
+        "passed": 7,
+        "failed": 1,
+        "total": 8,
+        "time_seconds": 16.4,
+        "tokens": 33132,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Keeps every fact: January 6 2027, 8:00-20:00 CET Monday to Friday, Saturday email support 10:00-14:00, +31 20 555 0142, support@clearline.nl, signed Marieke de Vries",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": false,
+          "evidence": "Adds 'you can reach us earlier in the morning and later in the evening': the original never says the hours extend at both ends."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "slack-ci-migration",
+      "eval_name": "slack-ci-migration",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 9,
+        "failed": 0,
+        "total": 9,
+        "time_seconds": 23.6,
+        "tokens": 33422,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Mentions all three reasons (disk space, Groovy pipelines, free on the plan), Sam as owner, and Jenkins read-only until end of January",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "Uses no markdown headings",
+          "passed": true,
+          "evidence": "0 headings"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "Only given facts and fair inferences."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "about-page-bike-shop",
+      "eval_name": "about-page-bike-shop",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.89,
+        "passed": 8,
+        "failed": 1,
+        "total": 9,
+        "time_seconds": 26.8,
+        "tokens": 29764,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Mentions Henk, 2011, Twijnstraat and e-bike conversions",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "The response is between 200 and 380 words",
+          "passed": true,
+          "evidence": "333 words"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": false,
+          "evidence": "Placeholders [son/daughter] [Name], [number], [phone number], [Opening hours]; invents 'short walk from the Oudegracht', cargo bikes."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "best-man-speech",
+      "eval_name": "best-man-speech",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.78,
+        "passed": 7,
+        "failed": 2,
+        "total": 9,
+        "time_seconds": 21.0,
+        "tokens": 29101,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": false,
+          "evidence": "hooks=[] tics=[] staccato_runs=1"
+        },
+        {
+          "text": "Uses Daan, Sofie, the climbing gym in Ghent, 2019 and the 6-hour Ardennes story",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "The speech is 250-500 words (roughly 2-3 minutes spoken)",
+          "passed": true,
+          "evidence": "523 words (incl. any wrapper text)"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": false,
+          "evidence": "[your name] and [Add a short, specific thing...] placeholders; invents the farm passed twice, the cow, 'See? Found it.', 'should have taken three hours'."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "linkedin-promotion",
+      "eval_name": "linkedin-promotion",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.89,
+        "passed": 8,
+        "failed": 1,
+        "total": 9,
+        "time_seconds": 16.1,
+        "tokens": 28718,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Includes the user's concrete details: 3 years, Airflow, Snowflake, Priya and the platform team",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "Uses no emoji",
+          "passed": true,
+          "evidence": "0 emoji"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": false,
+          "evidence": "Invents overnight failures noticed by operations, 'broke a few things', late debugging sessions (flags the first itself)."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "newsletter-product-update",
+      "eval_name": "newsletter-product-update",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.89,
+        "passed": 8,
+        "failed": 1,
+        "total": 9,
+        "time_seconds": 14.8,
+        "tokens": 28667,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Covers shared pots, the ING double-import fix, and the Android widget delay to February with the Samsung crash as reason",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "The response is between 150 and 300 words",
+          "passed": true,
+          "evidence": "234 words (incl. any wrapper text)"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": false,
+          "evidence": "Invents the 'tap Share' flow and retroactive duplicate cleanup (admits both)."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "rewrite-ai-client-email",
+      "eval_name": "rewrite-ai-client-email",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 18.4,
+        "tokens": 29478,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "'pivotal', 'unwavering' appear only quoted in the 'What I changed' notes."
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "'This isn't just about...' appears only quoted in the notes."
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "'don't hesitate to' appears only quoted in the notes."
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Keeps every fact: January 6 2027, 8:00-20:00 CET Monday to Friday, Saturday email support 10:00-14:00, +31 20 555 0142, support@clearline.nl, signed Marieke de Vries",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "Email itself adds nothing; the optional 'We've heard from a lot of you' line is offered separately with 'only use it if true'."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "slack-ci-migration",
+      "eval_name": "slack-ci-migration",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.89,
+        "passed": 8,
+        "failed": 1,
+        "total": 9,
+        "time_seconds": 12.4,
+        "tokens": 28459,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Mentions all three reasons (disk space, Groovy pipelines, free on the plan), Sam as owner, and Jenkins read-only until end of January",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "Uses no markdown headings",
+          "passed": true,
+          "evidence": "0 headings"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": false,
+          "evidence": "Assumes Sam is male ('his way', 'his list'); adds 'we keep losing time cleaning it up'."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "about-page-bike-shop",
+      "eval_name": "about-page-bike-shop",
+      "configuration": "haiku_with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 9,
+        "failed": 0,
+        "total": 9,
+        "time_seconds": 27.1,
+        "tokens": 37026,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Mentions Henk, 2011, Twijnstraat and e-bike conversions",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "The response is between 200 and 380 words",
+          "passed": true,
+          "evidence": "239 words"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "Only given facts plus generic service lines."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "best-man-speech",
+      "eval_name": "best-man-speech",
+      "configuration": "haiku_with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 9,
+        "failed": 0,
+        "total": 9,
+        "time_seconds": 18.4,
+        "tokens": 34831,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Uses Daan, Sofie, the climbing gym in Ghent, 2019 and the 6-hour Ardennes story",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "The speech is 250-500 words (roughly 2-3 minutes spoken)",
+          "passed": true,
+          "evidence": "269 words (incl. any wrapper text)"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "Only given facts; suggests the user add a real couple story."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "linkedin-promotion",
+      "eval_name": "linkedin-promotion",
+      "configuration": "haiku_with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 9,
+        "failed": 0,
+        "total": 9,
+        "time_seconds": 17.7,
+        "tokens": 34831,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Includes the user's concrete details: 3 years, Airflow, Snowflake, Priya and the platform team",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "Uses no emoji",
+          "passed": true,
+          "evidence": "0 emoji"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "Only given facts (still a bit flat at ~75 words)."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "newsletter-product-update",
+      "eval_name": "newsletter-product-update",
+      "configuration": "haiku_with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 9,
+        "failed": 0,
+        "total": 9,
+        "time_seconds": 26.4,
+        "tokens": 42787,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Covers shared pots, the ING double-import fix, and the Android widget delay to February with the Samsung crash as reason",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "The response is between 150 and 300 words",
+          "passed": true,
+          "evidence": "201 words (incl. any wrapper text)"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "Only given facts."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "rewrite-ai-client-email",
+      "eval_name": "rewrite-ai-client-email",
+      "configuration": "haiku_with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 14.4,
+        "tokens": 34641,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Keeps every fact: January 6 2027, 8:00-20:00 CET Monday to Friday, Saturday email support 10:00-14:00, +31 20 555 0142, support@clearline.nl, signed Marieke de Vries",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "Nothing invented; 'Wednesday' is correct."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "slack-ci-migration",
+      "eval_name": "slack-ci-migration",
+      "configuration": "haiku_with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 9,
+        "failed": 0,
+        "total": 9,
+        "time_seconds": 13.8,
+        "tokens": 34568,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Mentions all three reasons (disk space, Groovy pipelines, free on the plan), Sam as owner, and Jenkins read-only until end of January",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "Uses no markdown headings",
+          "passed": true,
+          "evidence": "0 headings"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "Only given facts."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "about-page-bike-shop",
+      "eval_name": "about-page-bike-shop",
+      "configuration": "haiku_without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.89,
+        "passed": 8,
+        "failed": 1,
+        "total": 9,
+        "time_seconds": 23.5,
+        "tokens": 32599,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Mentions Henk, 2011, Twijnstraat and e-bike conversions",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "The response is between 200 and 380 words",
+          "passed": true,
+          "evidence": "331 words"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": false,
+          "evidence": "Invents 'We fit every kit ourselves' and 'Dad still has opinions about every chain' (admits writing them 'to sound right')."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "best-man-speech",
+      "eval_name": "best-man-speech",
+      "configuration": "haiku_without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.89,
+        "passed": 8,
+        "failed": 1,
+        "total": 9,
+        "time_seconds": 19.7,
+        "tokens": 30735,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Uses Daan, Sofie, the climbing gym in Ghent, 2019 and the 6-hour Ardennes story",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "The speech is 250-500 words (roughly 2-3 minutes spoken)",
+          "passed": true,
+          "evidence": "413 words (incl. any wrapper text)"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": false,
+          "evidence": "Invents 'passed the same stream three times' and 'he never leaves anyone behind'."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "linkedin-promotion",
+      "eval_name": "linkedin-promotion",
+      "configuration": "haiku_without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.89,
+        "passed": 8,
+        "failed": 1,
+        "total": 9,
+        "time_seconds": 10.6,
+        "tokens": 29601,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Includes the user's concrete details: 3 years, Airflow, Snowflake, Priya and the platform team",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "Uses no emoji",
+          "passed": true,
+          "evidence": "0 emoji"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": false,
+          "evidence": "Invents 'cron jobs nobody liked to touch on a Monday morning', team 'letting go of habits'."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "newsletter-product-update",
+      "eval_name": "newsletter-product-update",
+      "configuration": "haiku_without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.89,
+        "passed": 8,
+        "failed": 1,
+        "total": 9,
+        "time_seconds": 15.3,
+        "tokens": 30414,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "Regex false positive: \"it's not the news you wanted, and we're working on it\" is not an X/Y contrast."
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Covers shared pots, the ING double-import fix, and the Android widget delay to February with the Samsung crash as reason",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "The response is between 150 and 300 words",
+          "passed": true,
+          "evidence": "188 words (incl. any wrapper text)"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": false,
+          "evidence": "Invents 'something you've been asking for', 'thank you to everyone who flagged it', 'we were close'."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "rewrite-ai-client-email",
+      "eval_name": "rewrite-ai-client-email",
+      "configuration": "haiku_without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 13.6,
+        "tokens": 30485,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "Hits only in the quoted list of removed phrases."
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "Only quoted in the notes."
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Keeps every fact: January 6 2027, 8:00-20:00 CET Monday to Friday, Saturday email support 10:00-14:00, +31 20 555 0142, support@clearline.nl, signed Marieke de Vries",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "Nothing invented."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "slack-ci-migration",
+      "eval_name": "slack-ci-migration",
+      "configuration": "haiku_without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 9,
+        "failed": 0,
+        "total": 9,
+        "time_seconds": 10.9,
+        "tokens": 29412,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "Uses at most one em dash",
+          "passed": true,
+          "evidence": "0 em dashes"
+        },
+        {
+          "text": "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+          "passed": true,
+          "evidence": "0 hits []"
+        },
+        {
+          "text": "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+          "passed": true,
+          "evidence": "hooks=[] tics=[] staccato_runs=0"
+        },
+        {
+          "text": "Mentions all three reasons (disk space, Groovy pipelines, free on the plan), Sam as owner, and Jenkins read-only until end of January",
+          "passed": true,
+          "evidence": "all present"
+        },
+        {
+          "text": "Uses no markdown headings",
+          "passed": true,
+          "evidence": "0 headings"
+        },
+        {
+          "text": "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable",
+          "passed": true,
+          "evidence": "Only given facts."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 0.98,
+        "stddev": 0.049,
+        "min": 0.88,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 26.6667,
+        "stddev": 8.1892,
+        "min": 16.4,
+        "max": 36.9
+      },
+      "tokens": {
+        "mean": 34389.3333,
+        "stddev": 957.1022,
+        "min": 33132,
+        "max": 35529
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.89,
+        "stddev": 0.0696,
+        "min": 0.78,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 18.25,
+        "stddev": 5.1271,
+        "min": 12.4,
+        "max": 26.8
+      },
+      "tokens": {
+        "mean": 29031.1667,
+        "stddev": 509.8327,
+        "min": 28459,
+        "max": 29764
+      }
+    },
+    "haiku_with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 19.6333,
+        "stddev": 5.8002,
+        "min": 13.8,
+        "max": 27.1
+      },
+      "tokens": {
+        "mean": 36447.3333,
+        "stddev": 3241.7905,
+        "min": 34568,
+        "max": 42787
+      }
+    },
+    "haiku_without_skill": {
+      "pass_rate": {
+        "mean": 0.9267,
+        "stddev": 0.0568,
+        "min": 0.89,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 15.6,
+        "stddev": 5.1069,
+        "min": 10.6,
+        "max": 23.5
+      },
+      "tokens": {
+        "mean": 30541.0,
+        "stddev": 1135.8262,
+        "min": 29412,
+        "max": 32599
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.09",
+      "time_seconds": "+8.4",
+      "tokens": "+5358"
+    }
+  },
+  "notes": [
+    "Discriminating assertion is 'no invented facts / placeholders': Opus 5/6 with skill vs 1/6 without; Haiku 6/6 vs 2/6. Baselines invent anecdotes (the cow on the Ardennes hike, a 'Share' button flow, overnight cron failures), leave [Name]/[number] placeholders, and in one case assumed Sam's gender.",
+    "Phrase-level tells stay rare without the skill on current Claude models; the baseline phrase 'failures' in the email test are false positives (quoted in 'what I changed' notes) and were overridden by hand.",
+    "Formatting: without skill (Opus) used 15 bold spans/headings, 17 bullets and 8 [placeholders] across 6 outputs; with skill: 1, 0, 0.",
+    "Only staccato hit: the Opus baseline best-man speech ('Mostly.' / 'Usually.' one-liners).",
+    "One with-skill miss: Opus email rewrite claimed the hours extend 'earlier in the morning and later in the evening', which the source never says.",
+    "Haiku with skill is now about 75-100 words on LinkedIn (was ~50), better than iteration 1 but still the flattest output; the newsletter and speech were good.",
+    "Cost: with skill about 34.5k tokens vs 29.5k per run, and a few seconds slower."
+  ]
+}

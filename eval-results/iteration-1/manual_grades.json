@@ -1,0 +1,106 @@
+{
+  "about-page-bike-shop/with_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      true,
+      "No invented specifics; notes that hours/house number are missing instead of placeholdering them."
+    ]
+  },
+  "about-page-bike-shop/without_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      false,
+      "Placeholders [name], [number], [days and hours]; invents Lekdijk, Utrecht Centraal, 'most small jobs done same day', 'we'll give you a call'."
+    ]
+  },
+  "about-page-bike-shop/haiku_with_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      true,
+      "Sticks to given facts; generic service promises only."
+    ]
+  },
+  "about-page-bike-shop/haiku_without_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      false,
+      "Leaves [Opening hours] and [Address and contact details] placeholders."
+    ]
+  },
+  "linkedin-promotion/with_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      true,
+      "Uses only given facts; suggests the user add a real specific rather than inventing one."
+    ]
+  },
+  "linkedin-promotion/without_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      false,
+      "Invents '3am' cron failures, 'took longer than planned', 'broke a few things', 'renaming DAGs three times' (admits it's a placeholder joke)."
+    ]
+  },
+  "linkedin-promotion/haiku_with_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      true,
+      "Only given facts (but the post is very thin)."
+    ]
+  },
+  "linkedin-promotion/haiku_without_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      false,
+      "Invents 'backing the idea when it was still rough', 'pushing me when I needed it', 'putting up with my migration questions'."
+    ]
+  },
+  "rewrite-ai-client-email/with_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      true,
+      "Every sentence maps to the original."
+    ]
+  },
+  "rewrite-ai-client-email/without_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      false,
+      "Adds 'We've heard from a lot of you that it's hard to reach us early...' (it flags this itself)."
+    ],
+    "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce)": [
+      true,
+      "'thrilled to announce', 'unwavering' etc. appear only quoted in the 'What I changed' notes, not in the email."
+    ],
+    "Contains no negative parallelism such as \"it's not just X, it's Y\"": [
+      true,
+      "The 'This isn't just...' line appears only quoted in the notes as something removed."
+    ]
+  },
+  "rewrite-ai-client-email/haiku_with_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      true,
+      "Adds weekday name (Wednesday), which is correct; nothing invented."
+    ]
+  },
+  "rewrite-ai-client-email/haiku_without_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      true,
+      "Nothing invented."
+    ]
+  },
+  "slack-ci-migration/with_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      true,
+      "Only given facts."
+    ]
+  },
+  "slack-ci-migration/without_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      false,
+      "Adds 'After that it goes away' (shutdown after January was not stated)."
+    ]
+  },
+  "slack-ci-migration/haiku_with_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      true,
+      "Only given facts."
+    ]
+  },
+  "slack-ci-migration/haiku_without_skill": {
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable": [
+      true,
+      "'new work should go to GitHub Actions' is a fair inference."
+    ]
+  }
+}

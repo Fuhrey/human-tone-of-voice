@@ -1,0 +1,13 @@
+{
+  "eval_name": "rewrite-ai-client-email",
+  "prompt": "My colleague wrote this with ChatGPT and it sounds so fake. Can you rewrite it so it sounds like a normal person? It's going out to our clients.\n\nSubject: Exciting Updates to Our Service Hours!\n\nDear Valued Clients,\n\nI hope this email finds you well! We are thrilled to announce some pivotal changes to our support hours \u2014 changes that underscore our unwavering commitment to providing you with seamless, world-class service.\n\nStarting January 6, 2027, our support team will be available from 8:00 to 20:00 CET, Monday through Friday, extending our hours by two hours each day. Additionally, weekend support via email will now be available on Saturdays from 10:00 to 14:00, ensuring you're never left without assistance.\n\nThis isn't just about longer hours \u2014 it's about being there when you need us most. Our phone number (+31 20 555 0142) remains unchanged, and you can still reach us at support@clearline.nl.\n\nWe truly value your partnership and look forward to continuing this journey together. Should you have any questions, please don't hesitate to reach out!\n\nWarm regards,\nMarieke de Vries\nCustomer Success Lead, Clearline",
+  "assertions": [
+    "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce)",
+    "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+    "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+    "Uses at most one em dash",
+    "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+    "Keeps every fact: January 6 2027, 8:00-20:00 CET Monday to Friday, Saturday email support 10:00-14:00, +31 20 555 0142, support@clearline.nl, signed Marieke de Vries",
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable"
+  ]
+}

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: newsletter-product-update
+expected_outcome: |
+  A friendly ~200 word newsletter intro covering the shared pots launch, the ING double-import fix and the Android widget delay to February (Samsung crash), without hype vocabulary or spin.

@@ -1,0 +1,15 @@
+{
+  "eval_name": "best-man-speech",
+  "prompt": "I'm the best man at my brother Daan's wedding next Saturday. He's marrying Sofie, they met at a climbing gym in Ghent in 2019. Daan once got us lost for 6 hours on a hike in the Ardennes because he refused to use a map. Can you write me a speech, about 2-3 minutes?",
+  "assertions": [
+    "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+    "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+    "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+    "Uses at most one em dash",
+    "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+    "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+    "Uses Daan, Sofie, the climbing gym in Ghent, 2019 and the 6-hour Ardennes story",
+    "The speech is 250-500 words (roughly 2-3 minutes spoken)",
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable"
+  ]
+}

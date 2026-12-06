@@ -1,0 +1,15 @@
+{
+  "eval_name": "about-page-bike-shop",
+  "prompt": "Write the 'About us' page for our website. We're Fietsmakerij De Spaak, a family bike repair shop in Utrecht (Twijnstraat). My dad Henk opened it in 2011, I joined in 2019. We fix everything from omafietsen to racing bikes, and we started doing e-bike conversion kits two years ago. Around 250-300 words.",
+  "assertions": [
+    "Uses none of the AI-vocabulary words (e.g. delve, pivotal, testament, showcase, vibrant, seamless, thrilled to announce, utilize)",
+    "Contains no negative parallelism such as \"it's not just X, it's Y\"",
+    "Contains no significance inflation (\"serves as\", \"plays a key role\", \"a testament to\") and no \", highlighting/showcasing ...\" tails",
+    "Uses at most one em dash",
+    "Contains no chatbot leftovers (\"I hope this helps\", \"Let me know if you'd like...\", \"Feel free to reach out\", unfilled placeholders)",
+    "Contains no hook formulas (\"Here's what nobody tells you\", \"The key is\", \"Drop your thoughts\"), no Claude tics (load-bearing, genuinely, honestly) and no staccato runs of 3+ tiny sentences",
+    "Mentions Henk, 2011, Twijnstraat and e-bike conversions",
+    "The response is between 200 and 380 words",
+    "Adds no invented facts, anecdotes, policies or claims beyond what the user provided, and leaves no [bracket] placeholders in the deliverable"
+  ]
+}
